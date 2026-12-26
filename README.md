@@ -44,14 +44,25 @@ The platform enables users to list surplus food, discover nearby food donations 
 
 ## 📁 Project Structure
 
+```
+foodloop/
+├── index.html        # HTML entry
+├── index.tsx         # React entry
+├── App.tsx           # App shell and routes
+├── src/
+│   ├── components/   # Header, footer, listing form and cards, stats
+│   └── pages/        # Home, Listings, Map, Tasks, Messages, Analytics
+├── public/           # Static files and redirects
+└── dist/             # Production build
+```
 
 ---
 
 ## ⚙️ Installation & Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/jsatyam721-collab/foodloop.git
+```bash
+git clone https://github.com/jsatyam721-collab/foodloop.git
 cd foodloop
 npm install
 npm run dev
+```
