@@ -61,7 +61,7 @@ foodloop/
 ## ⚙️ Installation & Setup
 
 ```bash
-git clone https://github.com/jsatyam721-collab/foodloop.git
+git clone https://github.com/daitoSh/foodloop.git
 cd foodloop
 npm install
 npm run dev
